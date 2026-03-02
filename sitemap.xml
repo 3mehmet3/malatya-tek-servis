@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <url>
+    <loc>https://malatyatekservis.com/</loc>
+    <lastmod>2025-08-07</lastmod>
+    <priority>1.00</priority>
+  </url>
+
+  <url>
+    <loc>https://malatyatekservis.com/iletisim.html</loc>
+    <lastmod>2025-08-07</lastmod>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://malatyatekservis.com/arcelik-servisi.html</loc>
+    <lastmod>2025-08-07</lastmod>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://malatyatekservis.com/klima-servisi.html</loc>
+    <lastmod>2025-08-07</lastmod>
+    <priority>0.80</priority>
+  </url>
+
+  <!-- Diğer hizmet sayfaların varsa buraya eklenebilir -->
+
+</urlset>
